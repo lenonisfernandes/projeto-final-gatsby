@@ -6,7 +6,7 @@ export default function SugestoesPage() {
         <Layout>
             <h3>Sugira um filme para que eu assista e analise:</h3>
             <div className="container">
-                <form name="form_sugestoes" method="post" data-netlify="true" data-netlify-honeypot="bot-field">
+                <form name="form_sugestoes" method="POST" data-netlify="true">
                     <input type="hidden" name="form-name" value="form_sugestoes" />
                     <label>Nome:
                         <input type="text" name="nome" required />
