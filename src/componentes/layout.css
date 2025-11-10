@@ -1,0 +1,116 @@
+.layout {
+    width: 100%;
+    height: 95vh;
+    display: grid;
+    grid:
+        "header" auto
+        "main" 1fr
+        "footer" auto / 1fr;
+    background-color: #121212; /* fundo escuro */
+    color: #e0e0e0;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.header {
+    grid-area: header;
+    background-color: #1c1c1c;
+    padding: 10px 20px;
+    border-bottom: 1px solid #2c2c2c;
+}
+
+.topnav {
+    overflow: hidden;
+    background-color: #1c1c1c;
+}
+
+.topnav a {
+    float: left;
+    display: block;
+    color: #e0e0e0;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s;
+}
+
+.topnav a:hover {
+    background-color: #2a2a2a;
+    color: #ff4757; /* vermelho de destaque */
+}
+
+.main {
+    grid-area: main;
+    padding: 20px;
+    text-align: center;
+}
+
+input[type=text],
+input[type=email],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+    border: 1px solid #333;
+    border-radius: 4px;
+    box-sizing: border-box;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    resize: vertical;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+input[type=text]:focus,
+input[type=email]:focus,
+select:focus,
+textarea:focus {
+    border-color: #ff4757;
+    outline: none;
+    background-color: #2f2f2f;
+}
+
+input[type=submit],
+input[type=reset],
+button {
+    background-color: #ff4757;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px 0;
+    transition: background 0.2s;
+}
+
+input[type=submit]:hover,
+input[type=reset]:hover,
+button:hover {
+    background-color: #ff5e6c;
+}
+
+.container {
+    width: 400px;
+    border-radius: 8px;
+    background-color: #1e1e1e;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    margin: 0 auto;
+}
+
+.erro {
+    color: #ff6b6b;
+    font-size: 0.9em;
+    text-align: right;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: #1c1c1c;
+    text-align: center;
+    padding: 10px;
+    border-top: 1px solid #2c2c2c;
+    font-size: 0.85em;
+    color: #999;
+}
